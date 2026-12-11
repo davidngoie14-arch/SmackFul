@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101014">
+<title>SMACKFUL — L'univers des mangas</title>
+<style>
+:root{--bg:#f7f7f8;--surface:#fff;--ink:#15151a;--muted:#777984;--line:#e8e8ec;--accent:#e53945;--accent2:#254fe5;--soft:#fff0f1;--shadow:0 18px 55px rgba(20,20,30,.09)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;transition:.25s}button,input,textarea,select{font:inherit}button{cursor:pointer}.topline{height:4px;background:linear-gradient(90deg,#111 0 33%,#e53945 33% 66%,#315de8 66%)}header{height:76px;background:var(--surface);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 5.5%;position:sticky;top:0;z-index:20}.brand{font-weight:950;letter-spacing:-1.8px;font-size:27px}.brand span{color:var(--accent)}.nav{display:flex;gap:28px;align-items:center}.nav a{color:var(--muted);font-size:13px;text-decoration:none;font-weight:700}.nav a:hover,.nav a.active{color:var(--ink)}.actions{display:flex;gap:10px;align-items:center}.iconbtn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:10px 12px}.btn{border:0;border-radius:12px;padding:12px 17px;font-weight:800;background:var(--ink);color:white}.btn.red{background:var(--accent)}.btn.blue{background:var(--accent2)}.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}.container{width:min(1180px,90%);margin:auto}.hero{padding:54px 0 34px;display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:900;color:var(--accent);text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,72px);line-height:.98;letter-spacing:-4px;margin:14px 0 18px;max-width:690px}.hero h1 em{font-style:normal;color:var(--accent)}.hero p{color:var(--muted);font-size:16px;line-height:1.7;max-width:560px}.heroBtns{display:flex;gap:11px;margin-top:25px;flex-wrap:wrap}.hero-art{height:360px;border-radius:28px;position:relative;overflow:hidden;background:radial-gradient(circle at 70% 25%,#ff6671 0,transparent 26%),linear-gradient(140deg,#101014,#252531 60%,#e53945);box-shadow:var(--shadow)}.hero-art:before{content:"";position:absolute;width:230px;height:310px;right:12%;top:30px;background:linear-gradient(145deg,#f8d6bd,#b46d62 48%,#20202a 49%);clip-path:polygon(44% 0,73% 9%,91% 34%,82% 55%,100% 100%,7% 100%,20% 58%,0 28%);filter:drop-shadow(15px 12px 0 rgba(0,0,0,.2));transform:rotate(-7deg)}.hero-art:after{content:"SMACKFUL";position:absolute;bottom:22px;left:25px;color:white;font-size:40px;font-weight:950;letter-spacing:-3px}.art-tag{position:absolute;top:22px;left:24px;color:white;font-size:11px;letter-spacing:2px;font-weight:900}.art-circle{position:absolute;width:180px;height:180px;border:1px solid rgba(255,255,255,.3);border-radius:50%;right:25%;top:80px}.section{padding:28px 0 40px}.sectionHead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}.sectionHead h2{font-size:27px;letter-spacing:-1px;margin:5px 0}.sectionHead p{margin:0;color:var(--muted);font-size:13px}.textlink{color:var(--accent);font-weight:800;text-decoration:none;font-size:13px}.chips{display:flex;gap:9px;flex-wrap:wrap;margin:18px 0 22px}.chip{border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:9px 14px;border-radius:30px;font-size:12px;font-weight:800}.chip.active{background:var(--ink);color:white;border-color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}.manga{min-width:0;cursor:pointer}.cover{height:230px;border-radius:15px;overflow:hidden;position:relative;background:var(--cover);box-shadow:0 8px 20px rgba(0,0,0,.1);display:flex;align-items:end;padding:14px;color:white}.cover:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(0,0,0,.7))}.cover:after{content:attr(data-mark);position:absolute;top:18px;left:15px;font-size:54px;font-weight:1000;line-height:1;opacity:.7;letter-spacing:-5px}.cover strong{position:relative;font-size:20px;line-height:1.02;letter-spacing:-.6px}.cover small{position:absolute;top:14px;right:12px;font-size:9px;letter-spacing:1px;font-weight:900}.meta{padding:11px 2px}.meta b{font-size:14px;display:block}.meta span{color:var(--muted);font-size:11px}.tag{display:inline-block;margin-top:7px;color:var(--accent);font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:.7px}.feature{background:var(--ink);color:white;border-radius:24px;padding:28px 30px;display:flex;align-items:center;justify-content:space-between;gap:25px;margin:15px 0 35px}.feature p{color:#b8b8c2;font-size:13px;line-height:1.6;max-width:560px}.feature h2{font-size:28px;margin:7px 0}.feature .eyebrow{color:#ff777e}.feature .btn{background:#fff;color:#111}.columns{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:22px}.panel h3{margin:4px 0 8px;font-size:20px}.panel p{color:var(--muted);font-size:13px;line-height:1.6}.idea{padding:14px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}.idea b{font-size:13px}.idea small{display:block;color:var(--muted);margin-top:4px}.vote{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;font-weight:900}.footer{margin-top:45px;padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:20px}.modal{position:fixed;inset:0;background:rgba(10,10,15,.62);z-index:50;display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.dialog{width:min(440px,100%);background:var(--surface);color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 90px rgba(0,0,0,.3);position:relative}.dialog h2{font-size:27px;letter-spacing:-1px;margin:10px 0}.dialog p{color:var(--muted);font-size:13px;line-height:1.6}.close{position:absolute;right:18px;top:16px;border:0;background:transparent;color:var(--muted);font-size:22px}.field{display:block;margin:14px 0}.field label{display:block;font-size:11px;font-weight:900;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:var(--bg);color:var(--ink);outline:none}.field textarea{min-height:90px;resize:vertical}.full{width:100%;margin-top:8px}.or{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:11px;margin:15px 0}.or:before,.or:after{content:"";height:1px;background:var(--line);flex:1}.notice{font-size:10px!important;color:var(--muted)!important}.readerCover{height:150px;border-radius:15px;margin:12px 0;background:linear-gradient(130deg,#191923,#d83743);display:flex;align-items:center;justify-content:center;color:white;font-size:30px;font-weight:950;letter-spacing:-1px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#15151a;color:white;padding:12px 18px;border-radius:12px;font-size:13px;z-index:90;display:none}.themeMenu{position:absolute;right:5%;top:68px;background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:12px;box-shadow:var(--shadow);display:none;z-index:30;width:220px}.themeMenu.show{display:block}.themeMenu button{display:flex;align-items:center;gap:9px;width:100%;border:0;background:transparent;padding:9px;border-radius:8px;color:var(--ink);font-size:12px;text-align:left}.swatch{width:17px;height:17px;border-radius:50%;background:linear-gradient(90deg,var(--a) 50%,var(--b) 50%);border:1px solid #ddd;flex:none}
+body.dark{--bg:#101014;--surface:#19191f;--ink:#f5f5f7;--muted:#a1a1ad;--line:#303039;--soft:#321d22;--shadow:0 18px 55px rgba(0,0,0,.3)}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}.hero{grid-template-columns:1fr}.hero-art{height:280px}.nav{gap:14px}.nav a:nth-child(4){display:none}}
+@media(max-width:600px){header{padding:0 5%;height:66px}.nav{display:none}.brand{font-size:24px}.actions .btn{padding:10px 12px;font-size:12px}.hero{padding-top:35px}.hero h1{letter-spacing:-2.5px}.hero-art{height:230px}.grid{grid-template-columns:repeat(2,1fr);gap:13px}.cover{height:205px}.feature{padding:22px;display:block}.feature .btn{margin-top:8px}.columns{grid-template-columns:1fr}.footer{display:block}.footer span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+  <div class="brand">SMACK<span>FUL</span></div>
+  <nav class="nav">
+    <a href="#accueil" class="active">Accueil</a><a href="#decouvrir">Découvrir</a><a href="#lab">SMACKFUL LAB</a><a href="#createur">Créateurs</a>
+  </nav>
+  <div class="actions">
+    <button class="iconbtn" title="Changer de thème" onclick="toggleThemes()">◐</button>
+    <button class="btn red" onclick="openModal('authModal')">Connexion</button>
+  </div>
+  <div class="themeMenu" id="themeMenu">
+    <button onclick="setTheme('light','#e53945','#254fe5')"><i class="swatch" style="--a:#fff;--b:#e53945"></i> Blanc & rouge</button>
+    <button onclick="setTheme('light','#254fe5','#e53945')"><i class="swatch" style="--a:#fff;--b:#254fe5"></i> Blanc & bleu</button>
+    <button onclick="setTheme('dark','#e53945','#254fe5')"><i class="swatch" style="--a:#111;--b:#e53945"></i> Noir & rouge</button>
+    <button onclick="setTheme('dark','#254fe5','#e53945')"><i class="swatch" style="--a:#111;--b:#254fe5"></i> Noir & bleu</button>
+    <button onclick="setTheme('light','#15151a','#fff')"><i class="swatch" style="--a:#15151a;--b:#fff"></i> Noir & blanc</button>
+  </div>
+</header>
+<main id="accueil" class="container">
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Lis. Imagine. Crée. Fais partie du mouvement.</div>
+      <h1>Les histoires qui te marquent <em>commencent ici.</em></h1>
+      <p>Découvre des univers originaux, soutiens les créateurs indépendants et participe à la naissance des prochains mangas cultes. SMACKFUL, c'est plus qu'une bibliothèque : c'est un terrain de création.</p>
+      <div class="heroBtns"><button class="btn red" onclick="document.querySelector('#decouvrir').scrollIntoView({behavior:'smooth'})">Explorer les mangas ↗</button><button class="btn ghost" onclick="document.querySelector('#lab').scrollIntoView({behavior:'smooth'})">Proposer une idée</button></div>
+    </div>
+    <div class="hero-art"><div class="art-tag">LA NOUVELLE GÉNÉRATION DE MANGAS</div><div class="art-circle"></div></div>
+  </section>
+  <section class="section" id="decouvrir">
+    <div class="sectionHead"><div><div class="eyebrow">À lire maintenant</div><h2>Entre dans l'histoire.</h2><p>Des mondes à explorer, des héros à rencontrer.</p></div><a class="textlink" href="#decouvrir" onclick="showAll()">Voir tout →</a></div>
+    <div class="chips"><button class="chip active" onclick="filterManga('Tous',this)">Tout</button><button class="chip" onclick="filterManga('Action',this)">Action</button><button class="chip" onclick="filterManga('Fantasy',this)">Fantasy</button><button class="chip" onclick="filterManga('Romance',this)">Romance</button><button class="chip" onclick="filterManga('Mystère',this)">Mystère</button><button class="chip" onclick="filterManga('Science-fiction',this)">Science-fiction</button></div>
+    <div class="grid" id="mangaGrid">
+      <article class="manga" data-genre="Action" onclick="readManga('NÉON ZERO','Action • 12 chapitres')"><div class="cover" style="--cover:linear-gradient(145deg,#10131e,#1b5c74 50%,#f04d50)" data-mark="零"><small>SMACKFUL ORIGINAL</small><strong>NÉON<br>ZERO</strong></div><div class="meta"><b>Néon Zero</b><span>Par K. Mavungu · 12 chapitres</span><div class="tag">Action · Original</div></div></article>
+      <article class="manga" data-genre="Fantasy" onclick="readManga('LES CENDRES D’AZUR','Fantasy • 8 chapitres')"><div class="cover" style="--cover:linear-gradient(145deg,#172a45,#637f9c 50%,#d5a66b)" data-mark="火"><small>NOUVEAU</small><strong>LES CENDRES<br>D’AZUR</strong></div><div class="meta"><b>Les Cendres d’Azur</b><span>Par Naya · 8 chapitres</span><div class="tag">Fantasy</div></div></article>
+      <article class="manga" data-genre="Mystère" onclick="readManga('MINUIT 404','Mystère • 5 chapitres')"><div class="cover" style="--cover:linear-gradient(145deg,#08090f,#34304b 55%,#9b314d)" data-mark="404"><small>À DÉCOUVRIR</small><strong>MINUIT<br>404</strong></div><div class="meta"><b>Minuit 404</b><span>Par Sora Ink · 5 chapitres</span><div class="tag">Mystère</div></div></article>
+      <article class="manga" data-genre="Romance" onclick="readManga('NOS JOURS EN BLEU','Romance • 16 chapitres')"><div class="cover" style="--cover:linear-gradient(145deg,#243e63,#8db4c9 55%,#e9a8a4)" data-mark="♡"><small>COUP DE CŒUR</small><strong>NOS JOURS<br>EN BLEU</strong></div><div class="meta"><b>Nos jours en bleu</b><span>Par Lune · 16 chapitres</span><div class="tag">Romance</div></div></article>
+      <article class="manga" data-genre="Science-fiction" onclick="readManga('ORBITAL SOUL','Science-fiction • 4 chapitres')"><div class="cover" style="--cover:linear-gradient(145deg,#11152d,#343e86 55%,#d24e80)" data-mark="Ω"><small>EN SÉRIE</small><strong>ORBITAL<br>SOUL</strong></div><div class="meta"><b>Orbital Soul</b><span>Par Aki Studio · 4 chapitres</span><div class="tag">Science-fiction</div></div></article>
+    </div>
+  </section>
+  <section class="feature" id="createur"><div><div class="eyebrow">Ta plume a sa place ici</div><h2>Tu as une histoire à raconter ?</h2><p>Publie ton manga, construis ton lectorat et fais grandir ton univers avec une communauté qui découvre ton travail chapitre après chapitre.</p></div><button class="btn" onclick="openModal('publishModal')">Devenir créateur ↗</button></section>
+  <section class="section" id="lab">
+    <div class="sectionHead"><div><div class="eyebrow">La création devient collective</div><h2>SMACKFUL LAB</h2><p>Les idées de la communauté peuvent devenir les histoires de demain.</p></div><button class="btn blue" onclick="openModal('ideaModal')">+ Proposer une idée</button></div>
+    <div class="columns">
+      <div class="panel"><h3>Idées qui font parler</h3><p>Vote pour les concepts qui méritent de prendre vie.</p>
+        <div class="idea"><div><b>Un monde où les souvenirs ont un prix</b><small>Concept · Fantasy / Drame · proposé par Kuro</small></div><button class="vote" onclick="vote(this)">♡ <span>128</span></button></div>
+        <div class="idea"><div><b>Le dernier train vers une ville disparue</b><small>Univers · Mystère · proposé par Mïa</small></div><button class="vote" onclick="vote(this)">♡ <span>94</span></button></div>
+        <div class="idea"><div><b>Un héros qui emprunte les pouvoirs de ses ennemis</b><small>Personnage · Action · proposé par Ryo</small></div><button class="vote" onclick="vote(this)">♡ <span>76</span></button></div>
+      </div>
+      <div class="panel"><div class="eyebrow">Une autre façon de créer</div><h3>Une communauté qui influence les histoires.</h3><p>Imagine un espace où les lecteurs peuvent suggérer des personnages, voter pour des pistes narratives ou participer à des défis créatifs. Les auteurs gardent le contrôle de leurs œuvres et choisissent les contributions qu'ils souhaitent intégrer.</p><button class="btn ghost" onclick="openModal('ideaModal')">Déposer mon idée</button></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="sectionHead"><div><div class="eyebrow">Bientôt sur SMACKFUL</div><h2>SMACKFUL Premium</h2><p>Une expérience enrichie, pensée pour les lecteurs et les créateurs.</p></div><span class="tag">EN PRÉPARATION</span></div>
+    <div class="panel" style="display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap"><div><h3>Plus de liberté dans ta lecture.</h3><p>Accès anticipé à certains chapitres, poursuite de lecture et outils de visibilité pour les créateurs. Les offres et avantages seront annoncés avant le lancement.</p></div><button class="btn ghost" onclick="toast('Premium arrive bientôt. Reste connecté !')">Être informé</button></div>
+  </section>
+  <footer class="footer"><div><b style="color:var(--ink)">SMACKFUL</b><br>Les histoires nous rapprochent.</div><span>© 2026 SMACKFUL · Prototype de présentation<br>Les mangas affichés sont des exemples de démonstration.</span></footer>
+</main>
+
+<div class="modal show" id="authModal">
+  <div class="dialog">
+    <button class="close" onclick="continueGuest()">×</button>
+    <div class="brand">SMACK<span>FUL</span></div>
+    <div class="eyebrow" style="margin-top:22px">Bienvenue dans ton prochain univers</div>
+    <h2>Comment veux-tu continuer ?</h2>
+    <p>Explore librement en invité ou connecte-toi pour retrouver tes favoris, ton historique et tes créations.</p>
+    <button class="btn red full" onclick="continueGuest()">Continuer en tant qu'invité</button>
+    <div class="or">OU</div>
+    <button class="btn full" onclick="showEmail()">Continuer avec mon e-mail</button>
+    <div id="emailArea" style="display:none">
+      <div class="field"><label>ADRESSE E-MAIL</label><input type="email" id="emailInput" placeholder="exemple@email.com"></div>
+      <button class="btn red full" onclick="emailDemo()">Continuer</button>
+      <p class="notice">Prototype : aucune adresse n'est envoyée ni enregistrée. Une authentification sécurisée sera nécessaire pour le lancement réel.</p>
+    </div>
+    <p class="notice" style="text-align:center;margin-top:16px">En continuant, tu acceptes les conditions d'utilisation et la politique de confidentialité de SMACKFUL.</p>
+  </div>
+</div>
+<div class="modal" id="publishModal"><div class="dialog"><button class="close" onclick="closeModal('publishModal')">×</button><div class="eyebrow">Espace créateur</div><h2>Présente ton manga.</h2><p>Prépare une fiche de publication. Dans cette maquette, elle reste locale et n'est pas envoyée sur un serveur.</p><div class="field"><label>TITRE DU MANGA</label><input id="pubTitle" placeholder="Le titre de ton histoire"></div><div class="field"><label>GENRE</label><select id="pubGenre"><option>Action</option><option>Fantasy</option><option>Romance</option><option>Mystère</option><option>Science-fiction</option></select></div><div class="field"><label>RÉSUMÉ</label><textarea id="pubDesc" placeholder="Présente ton univers en quelques lignes..."></textarea></div><button class="btn red full" onclick="publishDemo()">Créer ma fiche de manga</button></div></div>
+<div class="modal" id="ideaModal"><div class="dialog"><button class="close" onclick="closeModal('ideaModal')">×</button><div class="eyebrow">SMACKFUL LAB</div><h2>Une idée peut tout changer.</h2><p>Partage un concept original avec la communauté.</p><div class="field"><label>TITRE DE TON IDÉE</label><input id="ideaTitle" placeholder="Ex. : La ville sans ombre"></div><div class="field"><label>CATÉGORIE</label><select id="ideaType"><option>Concept d'histoire</option><option>Personnage</option><option>Univers</option><option>Défi créatif</option></select></div><div class="field"><label>TON IDÉE</label><textarea id="ideaDesc" placeholder="Décris ton idée..."></textarea></div><button class="btn blue full" onclick="submitIdea()">Partager mon idée</button></div></div>
+<div class="modal" id="readerModal"><div class="dialog"><button class="close" onclick="closeModal('readerModal')">×</button><div class="eyebrow">Fiche manga</div><h2 id="readerTitle">Titre</h2><p id="readerMeta"></p><div class="readerCover">SMACKFUL</div><p>La lecture complète et les pages de chapitre seront disponibles lorsque les œuvres et les fichiers seront hébergés sur la plateforme.</p><button class="btn red full" onclick="toast('La lecture sera bientôt disponible.');closeModal('readerModal')">Commencer la lecture</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+function openModal(id){document.getElementById(id).classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+function continueGuest(){closeModal('authModal');toast('Bienvenue sur SMACKFUL ! Tu navigues en invité.')}
+function showEmail(){document.getElementById('emailArea').style.display='block';document.getElementById('emailInput').focus()}
+function emailDemo(){let e=document.getElementById('emailInput').value;if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){toast('Entre une adresse e-mail valide.');return}closeModal('authModal');toast('Démo : la connexion e-mail sera activée avec le vrai système de comptes.')}
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.style.display='none',2800)}
+function filterManga(g,b){document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.querySelectorAll('.manga').forEach(m=>m.style.display=(g==='Tous'||m.dataset.genre===g)?'block':'none')}
+function showAll(){let b=document.querySelector('.chip');filterManga('Tous',b)}
+function readManga(t,m){document.getElementById('readerTitle').textContent=t;document.getElementById('readerMeta').textContent=m;openModal('readerModal')}
+function vote(b){let s=b.querySelector('span');s.textContent=Number(s.textContent)+1;b.style.color='var(--accent)';b.disabled=true;toast('Merci pour ton vote !')}
+function publishDemo(){let t=document.getElementById('pubTitle').value.trim();if(!t){toast('Ajoute le titre de ton manga.');return}closeModal('publishModal');toast('Fiche « '+t+' » préparée en démonstration.')}
+function submitIdea(){let t=document.getElementById('ideaTitle').value.trim(),d=document.getElementById('ideaDesc').value.trim();if(!t||!d){toast('Ajoute un titre et une description.');return}closeModal('ideaModal');toast('Ton idée « '+t+' » est prête. Le partage serveur sera activé plus tard.')}
+function toggleThemes(){document.getElementById('themeMenu').classList.toggle('show')}
+function setTheme(mode,a,b){document.body.classList.toggle('dark',mode==='dark');document.documentElement.style.setProperty('--accent',a);document.documentElement.style.setProperty('--accent2',b);document.getElementById('themeMenu').classList.remove('show')}
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m&&m.id!=='authModal')m.classList.remove('show')}));
+</script>
+</body></html>
