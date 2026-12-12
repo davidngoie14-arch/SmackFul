@@ -127,23 +127,44 @@ async function loadMangasFromDatabase() {
       card.className = 'manga';
       card.dataset.genre = manga.genre || '';
 
-      const cover = document.createElement('div');
-      cover.className = 'cover';
-      cover.style.cssText =
-        'min-height:150px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#254fe5,#e53945);color:white;font-size:28px;font-weight:bold;';
-      cover.textContent = manga.title.substring(0, 2).toUpperCase();
+      
+const cover = document.createElement('div');
+cover.className = 'cover';
+cover.style.setProperty(
+  '--cover',
+  'linear-gradient(145deg, #254fe5, #e53945)'
+);
+cover.dataset.mark = manga.title.substring(0, 2).toUpperCase();
 
-      const title = document.createElement('h3');
-      title.textContent = manga.title;
+const label = document.createElement('small');
+label.textContent = 'NOUVEAU';
 
-      const description = document.createElement('p');
-      description.textContent =
-        manga.description || 'Un manga publié sur SMACKFUL.';
+const coverTitle = document.createElement('strong');
+coverTitle.textContent = manga.title;
 
-      const creator = document.createElement('small');
-      creator.textContent = 'Créateur : ' + (manga.creator || 'Inconnu');
+cover.append(label, coverTitle);
 
-      card.append(cover, title, description, creator);
+const meta = document.createElement('div');
+meta.className = 'meta';
+
+const name = document.createElement('b');
+name.textContent = manga.title;
+
+const creatorInfo = document.createElement('span');
+creatorInfo.textContent = 'Par ' + (manga.creator || 'Créateur inconnu');
+
+const tag = document.createElement('div');
+tag.className = 'tag';
+tag.textContent = manga.genre || 'Manga';
+
+meta.append(name, creatorInfo, tag);
+
+card.append(cover, meta);
+
+card.addEventListener('click', () => {
+  readManga(manga.title, (manga.genre || 'Manga') + ' • ' + (manga.creator || 'Créateur inconnu'));
+});
+
       grid.appendChild(card);
     });
 
