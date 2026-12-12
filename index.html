@@ -110,5 +110,49 @@ function submitIdea(){let t=document.getElementById('ideaTitle').value.trim(),d=
 function toggleThemes(){document.getElementById('themeMenu').classList.toggle('show')}
 function setTheme(mode,a,b){document.body.classList.toggle('dark',mode==='dark');document.documentElement.style.setProperty('--accent',a);document.documentElement.style.setProperty('--accent2',b);document.getElementById('themeMenu').classList.remove('show')}
 document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m&&m.id!=='authModal')m.classList.remove('show')}));
+async function loadMangasFromDatabase() {
+  try {
+    const response = await fetch('/api/mangas');
+    const data = await response.json();
+
+    if (!data.success) {
+      console.error('Erreur de chargement des mangas');
+      return;
+    }
+
+    const grid = document.getElementById('mangaGrid');
+
+    data.mangas.forEach(manga => {
+      const card = document.createElement('article');
+      card.className = 'manga';
+      card.dataset.genre = manga.genre || '';
+
+      const cover = document.createElement('div');
+      cover.className = 'cover';
+      cover.style.cssText =
+        'min-height:150px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#254fe5,#e53945);color:white;font-size:28px;font-weight:bold;';
+      cover.textContent = manga.title.substring(0, 2).toUpperCase();
+
+      const title = document.createElement('h3');
+      title.textContent = manga.title;
+
+      const description = document.createElement('p');
+      description.textContent =
+        manga.description || 'Un manga publié sur SMACKFUL.';
+
+      const creator = document.createElement('small');
+      creator.textContent = 'Créateur : ' + (manga.creator || 'Inconnu');
+
+      card.append(cover, title, description, creator);
+      grid.appendChild(card);
+    });
+
+  } catch (error) {
+    console.error('Erreur :', error);
+  }
+}
+
+loadMangasFromDatabase();
+
 </script>
 </body></html>
