@@ -93,8 +93,19 @@ export async function onRequestPost(context) {
       },
       { status: 201 }
     );
-
   } catch (error) {
+    console.error("Erreur inscription SMACKFUL :", error);
+
+    return Response.json(
+      {
+        success: false,
+        message: "Une erreur est survenue lors de l'inscription."
+      },
+      { status: 500 }
+    );
+  }
+}
+  
     return Response.json(
       { success: false, message: "Une erreur est survenue lors de l'inscription." },
       { status: 500 }
