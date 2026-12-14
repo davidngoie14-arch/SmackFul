@@ -106,9 +106,3 @@ export async function onRequestPost(context) {
   }
 }
   
-    return Response.json(
-      { success: false, message: "Une erreur est survenue lors de l'inscription." },
-      { status: 500 }
-    );
-  }
-}
